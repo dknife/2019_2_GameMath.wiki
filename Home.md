@@ -29,3 +29,6 @@
 
 [[Lab00-2 main 함수 사용하기|2018GameMathLab0002_basicsMain]]
 
+#### 강의 노트
+
+[강의 0]()
