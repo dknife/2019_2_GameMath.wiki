@@ -29,8 +29,3 @@
 
 [[Lab00-2 main 함수 사용하기|2018GameMathLab0002_basicsMain]]
 
-[[Lab00-3 간단한 벡터 연산 구현|2018GameMathLab0003_VectorBasics]]
-
-[[Lab00-4 Numpy를 이용한 간단한 벡터 연산|2018GameMathLab0004_VectorBasicsWithNumpy]]
-
-[[Lab00-5 벡터 사잇각 계산|2018GameMathLab0005_angleBetweenVectors]]
