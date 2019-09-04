@@ -21,6 +21,10 @@
 
 [PyCharm IDE](https://www.jetbrains.com/pycharm/download/#section=windows) download and install
 
+#### 숙제
+
+숙제 1: 자신의 컴퓨터 (집이나 학습을 위해 사용할 수 있는 학교의 컴퓨터 등)에 파이썬과 파이참을 설치한 뒤, 직각 삼각형의 밑변과 높이 값에 다라 빗변의 값을 계산할 수 있는 프로그램을 작성해서 그 코드와 결과를 출력해 오라.
+
 #### 실습
 
 ##### 실습 1: Python의 이해
