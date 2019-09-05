@@ -36,3 +36,5 @@
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+[강의노트] (https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/GameMathLectureNote_ALL.pdf)
