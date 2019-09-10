@@ -1,6 +1,6 @@
 [강의 홈으로](https://github.com/dknife/dknife.github.io/wiki/Lecture_Homepage)
 
-### 2018-2학기 동명대학교 게임공학과
+### 2019-2학기 동명대학교 게임공학과
 
 ### 게임수학
 --------------------------------
