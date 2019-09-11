@@ -36,8 +36,11 @@
 
 [Lab01-2 조건 분기 if문](https://colab.research.google.com/drive/1PBzvsc2opIFUoom_ODbEcTO69mvChrS6#scrollTo=wSlt-MsF981J)
 
+[Lab01-3 반복문](https://colab.research.google.com/drive/1OdAo6ECERiwy-JEV7MPEFyGtQVp1AUs4#scrollTo=fOzPKmkODwP9)
+
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
 
 [강의노트](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/GameMathLectureNote_ALL.pdf)
+
