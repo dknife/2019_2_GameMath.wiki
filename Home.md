@@ -38,6 +38,8 @@
 
 [Lab01-3 반복문](https://colab.research.google.com/drive/1OdAo6ECERiwy-JEV7MPEFyGtQVp1AUs4#scrollTo=fOzPKmkODwP9)
 
+[Lab01-4 간단한 벡터 길이 구하기](https://colab.research.google.com/drive/16ad9xgkK_mQS_Zjn-5eR44ijrMOfqZIP#scrollTo=tKJsdqpOL6Vm)
+
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
