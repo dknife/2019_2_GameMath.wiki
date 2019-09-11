@@ -35,6 +35,8 @@
 
 [Lab01-1 구글 Colaboratory 테스트](https://colab.research.google.com/drive/1oJ8LdajlQS1iBlAIAfSoNCUDPUWm7V6D)
 
+[구글 Colab](https://colab.research.google.com/drive/1oJ8LdajlQS1iBlAIAfSoNCUDPUWm7V6D)
+
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
