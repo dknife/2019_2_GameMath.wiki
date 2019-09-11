@@ -34,6 +34,7 @@
 
 [Lab01-1 변수와 연산](https://colab.research.google.com/drive/1Mp2pIWgPn9You3vApiHx7kY0BnhP2ibR#scrollTo=1AnFPLyr7s0M)
 
+[Lab01-2 조건 분기 if문](https://colab.research.google.com/drive/1PBzvsc2opIFUoom_ODbEcTO69mvChrS6#scrollTo=wSlt-MsF981J)
 
 #### 강의 노트
 
