@@ -46,3 +46,9 @@
 
 [강의노트](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/GameMathLectureNote_ALL.pdf)
 
+학습 주제 1 - 소개
+
+학습 주제 2 - 벡터의 이해와 벡터의 표현. 벡터의 크기 
+
+학습 주제 3 - 벡터의 연산과 내적의 이해
+
