@@ -39,9 +39,16 @@
 
 #### 실습
 
-##### 실습 1: Python의 이해
+##### 실습 3: 벡터 연산
 
-[Lab01-4 간단한 벡터 길이 구하기](https://colab.research.google.com/drive/16ad9xgkK_mQS_Zjn-5eR44ijrMOfqZIP#scrollTo=tKJsdqpOL6Vm)
+[Lab03-1 간단한 함수 만들어 보기]()
+
+
+##### 실습 2: 벡터 다루기
+
+[Lab02-1 간단한 벡터 길이 구하기](https://colab.research.google.com/drive/16ad9xgkK_mQS_Zjn-5eR44ijrMOfqZIP#scrollTo=tKJsdqpOL6Vm)
+
+##### 실습 1: Python의 이해
 
 [Lab01-3 반복문](https://colab.research.google.com/drive/1OdAo6ECERiwy-JEV7MPEFyGtQVp1AUs4#scrollTo=fOzPKmkODwP9)
 
