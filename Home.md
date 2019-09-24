@@ -25,21 +25,6 @@
 
 숙제 1: 자신의 컴퓨터 (집이나 학습을 위해 사용할 수 있는 학교의 컴퓨터 등)에 파이썬과 파이참을 설치한 뒤, 직각 삼각형의 밑변과 높이 값에 따라 빗변의 값을 계산할 수 있는 프로그램을 작성해서 그 코드와 결과를 출력해 오라.
 
-#### 실습
-
-##### 실습 1: Python의 이해
-
-
-[구글 Colab - colab.research.google.com](https://colab.research.google.com)
-
-[Lab01-1 변수와 연산](https://colab.research.google.com/drive/1Mp2pIWgPn9You3vApiHx7kY0BnhP2ibR#scrollTo=1AnFPLyr7s0M)
-
-[Lab01-2 조건 분기 if문](https://colab.research.google.com/drive/1PBzvsc2opIFUoom_ODbEcTO69mvChrS6#scrollTo=wSlt-MsF981J)
-
-[Lab01-3 반복문](https://colab.research.google.com/drive/1OdAo6ECERiwy-JEV7MPEFyGtQVp1AUs4#scrollTo=fOzPKmkODwP9)
-
-[Lab01-4 간단한 벡터 길이 구하기](https://colab.research.google.com/drive/16ad9xgkK_mQS_Zjn-5eR44ijrMOfqZIP#scrollTo=tKJsdqpOL6Vm)
-
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
@@ -51,4 +36,27 @@
 학습 주제 2 - 벡터의 이해와 벡터의 표현. 벡터의 크기 
 
 학습 주제 3 - 벡터의 연산과 내적의 이해
+
+#### 실습
+
+##### 실습 1: Python의 이해
+
+[Lab01-4 간단한 벡터 길이 구하기](https://colab.research.google.com/drive/16ad9xgkK_mQS_Zjn-5eR44ijrMOfqZIP#scrollTo=tKJsdqpOL6Vm)
+
+[Lab01-3 반복문](https://colab.research.google.com/drive/1OdAo6ECERiwy-JEV7MPEFyGtQVp1AUs4#scrollTo=fOzPKmkODwP9)
+
+[Lab01-2 조건 분기 if문](https://colab.research.google.com/drive/1PBzvsc2opIFUoom_ODbEcTO69mvChrS6#scrollTo=wSlt-MsF981J)
+
+[Lab01-1 변수와 연산](https://colab.research.google.com/drive/1Mp2pIWgPn9You3vApiHx7kY0BnhP2ibR#scrollTo=1AnFPLyr7s0M)
+
+[구글 Colab - colab.research.google.com](https://colab.research.google.com)
+
+
+
+
+
+
+
+
+
 
