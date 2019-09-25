@@ -41,7 +41,7 @@
 
 ##### 실습 3: 벡터 연산
 
-[Lab03-1 간단한 함수 만들어 보기]()
+[Lab03-1 간단한 함수 만들어 보기](https://drive.google.com/drive/folders/1BUN5zh186DW-HtQbpGmceYQdm7180G6N)
 
 
 ##### 실습 2: 벡터 다루기
