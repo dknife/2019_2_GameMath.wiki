@@ -41,7 +41,7 @@
 
 ##### 실습 3: 벡터 연산
 
-[Lab03-5 벡터 덧셈과 뺄셈 - 모든 차원 처리]()
+[Lab03-5 벡터 덧셈과 뺄셈 - 모든 차원 처리](https://colab.research.google.com/drive/1C5e4uqhhjzKnJmqBMTx23IhzNIB2Qj1e#scrollTo=R_lDSJqPM_TZ)
 
 [Lab03-4 벡터 덧셈 - 3차원만 처리하는 버전](https://colab.research.google.com/drive/1e3dTRBt5tcqjaP4Q10Kviam-WRLm0Gqz)
 
