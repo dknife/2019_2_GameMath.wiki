@@ -41,6 +41,8 @@
 
 ##### 실습 3: 벡터 연산
 
+[Lab03-2 벡터의 길이를 구하는 함수 만들어 보기](https://colab.research.google.com/drive/1JYR2gVs9nwngklPuIPhrDUT0IhUVylA6#scrollTo=wUKvKPvO1yYD)
+
 [Lab03-1 간단한 함수 만들어 보기](https://drive.google.com/drive/folders/1BUN5zh186DW-HtQbpGmceYQdm7180G6N)
 
 
