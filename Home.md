@@ -44,6 +44,11 @@
 
 #### 실습
 
+##### 실습 4: 다양한 벡터 연산
+
+[Lab04-1 벡터 연산 - 더학기, 빼기, 스칼라 곱하기](https://colab.research.google.com/drive/1vJbsYaXgk4Ds2yQ9lBlX3F-dLQLRhtW1)
+
+
 ##### 실습 3: 벡터 연산
 
 [Lab03-5 벡터 덧셈과 뺄셈 - 모든 차원 처리](https://colab.research.google.com/drive/1C5e4uqhhjzKnJmqBMTx23IhzNIB2Qj1e#scrollTo=R_lDSJqPM_TZ)
