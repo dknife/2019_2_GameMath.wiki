@@ -46,6 +46,8 @@
 
 ##### 실습 4: 다양한 벡터 연산
 
+[Lab04-3 벡터 내적을 이용한 투영 벡터 구하기](https://colab.research.google.com/drive/1PsDJRS1NObYg6Z9cckKeor-EH3L8veG4#scrollTo=xvWstgoXO2yG)
+
 [Lab04-2 벡터 내적](https://colab.research.google.com/drive/1XH7vVti6YdQPM-k4ch4o1MODkZ784Zaf#scrollTo=gYYMvgHnBQPa)
 
 [Lab04-1 벡터 연산 - 더하기, 빼기, 스칼라 곱하기](https://colab.research.google.com/drive/1vJbsYaXgk4Ds2yQ9lBlX3F-dLQLRhtW1)
