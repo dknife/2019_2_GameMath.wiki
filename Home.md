@@ -28,6 +28,8 @@
 숙제 2: 현재 구현한 벡터 더하기와 빼기는 피연산 벡터 둘의 차원이 일치하지 않으면 연산을 수행하지 못 한다. 서로 다른 차원의 벡터가 들어오면 차원이 낮은 벡터는 높은 차원의 벡터가 추가로 가진 차원의 원소가 모두 0인 것으로 간주하고, 연산을 수행하도록 이를 고치라.
 예를 들어 (1, 2, 3) + (1, 2) 는 (1, 2, 3) + (1, 2, 0) = (2, 3, 3)이 된다.
 
+[해답](https://colab.research.google.com/drive/1WY6LDWFWphay5WljpBaV-mpNb9Bc1iCc#scrollTo=p9L8y2axzd6H)
+
 #### 강의 노트
 
 [강의 0](https://github.com/dknife/2019_2_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
