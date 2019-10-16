@@ -52,6 +52,10 @@ https://drive.google.com/file/d/1HhJur6bzpDOO2pu4ENAQQydtga9_YEmH/view?
 
 #### 실습
 
+##### 실습 5: 벡터 내적과 외적
+
+[Lab05-1 벡터 내적과 외적](https://colab.research.google.com/drive/1PsDJRS1NObYg6Z9cckKeor-EH3L8veG4#scrollTo=xvWstgoXO2yG)
+
 ##### 실습 4: 다양한 벡터 연산
 
 [Lab04-3 벡터 내적을 이용한 투영 벡터 구하기](https://colab.research.google.com/drive/1PsDJRS1NObYg6Z9cckKeor-EH3L8veG4#scrollTo=xvWstgoXO2yG)
