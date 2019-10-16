@@ -20,6 +20,9 @@
 
 삼각형을 구성하는 세 개의 꼭지점 P0, P1, P2를 주면, P0가 변 P1, P2에 내린 수선의 발의 좌표를 구하라.
 
+https://drive.google.com/file/d/1HhJur6bzpDOO2pu4ENAQQydtga9_YEmH/view?
+
+
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
