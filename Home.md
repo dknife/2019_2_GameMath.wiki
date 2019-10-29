@@ -22,8 +22,13 @@
 
 삼각형을 구성하는 세 개의 꼭지점 P0, P1, P2를 주면, P0가 변 P1, P2에 내린 수선의 발의 좌표를 구하라.
 
-https://drive.google.com/file/d/1HhJur6bzpDOO2pu4ENAQQydtga9_YEmH/view?
+[정답](https://drive.google.com/file/d/1HhJur6bzpDOO2pu4ENAQQydtga9_YEmH/view?)
 
+##### 수시고사 2 (10월 30일) 
+
+중간 고사의 문제를 조금 바꾼 다음 문제를 풀어 보라. 
+
+[문제지]
 
 #### 실습 환경
 
