@@ -28,7 +28,7 @@
 
 중간 고사의 문제를 조금 바꾼 다음 문제를 풀어 보라. 
 
-[문제지]
+[문제지](https://github.com/dknife/2019_2_GameMath/blob/master/%EC%88%98%EC%8B%9C%EA%B3%A0%EC%82%AC2.pdf)
 
 #### 실습 환경
 
