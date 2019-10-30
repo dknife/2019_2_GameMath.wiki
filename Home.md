@@ -30,6 +30,13 @@
 
 [문제지](https://github.com/dknife/2019_2_GameMath/blob/master/%EC%88%98%EC%8B%9C%EA%B3%A0%EC%82%AC2.pdf)
 
+
+##### 도전과제 1 (10월 30일) 
+
+다음 문제를 해결해 보라
+
+[도전문제](https://drive.google.com/file/d/1uzdFJoM_LxTzg0vS3xt_sO5o2Eho9aUY/view?usp=sharing)
+
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
