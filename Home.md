@@ -66,6 +66,10 @@
 
 #### 실습
 
+##### 실습 6: Numpy 활용하기
+
+[Lab06-1 Numpy를 활용하기](https://colab.research.google.com/drive/13QHcELPfKVFwMraFav3z3QHJVbz4ps_X?pli=1&authuser=1#scrollTo=PBjpH7erbOSG)
+
 ##### 실습 5: 벡터 내적과 외적
 
 [Lab05-1 벡터 내적과 외적](https://colab.research.google.com/drive/1PsDJRS1NObYg6Z9cckKeor-EH3L8veG4#scrollTo=xvWstgoXO2yG)
