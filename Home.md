@@ -81,6 +81,10 @@
 
 #### 실습
 
+##### 실습 7: Numpy로 벡터와 행렬 이해하기
+
+[Lab07-01 Numpy로 벡터와 행렬 이해하기](https://colab.research.google.com/drive/1cxLnb2_82dbda55dP3VHyqrNAPPmMUN6#scrollTo=_yEtjmio4rBX)
+
 ##### 실습 6: Numpy 활용하기
 
 [Lab06-1 Numpy를 활용하기](https://colab.research.google.com/drive/13QHcELPfKVFwMraFav3z3QHJVbz4ps_X?pli=1&authuser=1#scrollTo=PBjpH7erbOSG)
