@@ -81,6 +81,8 @@
 
 #### 실습
 
+[Lab07-01 3차원 행령 그리기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
+
 ##### 실습 7: Numpy로 벡터와 행렬 이해하기
 
 [Lab07-02 행렬의 시각적 이해 1](https://colab.research.google.com/drive/1kLOw4SP8U7iOCet7N3ErEK_uylDz2KU5#scrollTo=EPhzY8RyewEw)
