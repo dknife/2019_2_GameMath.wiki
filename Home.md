@@ -83,7 +83,7 @@
 
 ##### 실습 8: 행렬과 변환
 
-[Lab08-01 행렬을 이용한 2차원 회전]()
+[Lab08-01 3차원 행렬을 가시화하기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
 
 
 ##### 실습 7: Numpy로 벡터와 행렬 이해하기
@@ -141,7 +141,7 @@
 
 
 
-[Lab07-01 3차원 행렬 그리기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
+
 
 
 
