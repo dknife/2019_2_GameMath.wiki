@@ -85,6 +85,7 @@
 
 [Lab08-01 3차원 행렬을 가시화하기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
 
+[Lab08-02 회전행렬 만들기](https://colab.research.google.com/drive/13gH12rzvqBRzkTYghaXFt9wUrO2HqFjT)
 
 ##### 실습 7: Numpy로 벡터와 행렬 이해하기
 
