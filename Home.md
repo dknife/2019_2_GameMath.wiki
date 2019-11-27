@@ -90,6 +90,8 @@
 
 [Lab09-02 동차좌표 변환 행렬 가시화](https://colab.research.google.com/drive/171oYKfI7lDpxUN2zxbq5X3rlzz5dJDsz)
 
+[Lab09-03 복잡한 행렬들](https://colab.research.google.com/drive/1fzd6Cky03gHMz0K4KoX-D6FnmqhY7i_O)
+
 ##### 실습 8: 행렬과 변환
 
 [Lab08-01 3차원 행렬을 가시화하기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
