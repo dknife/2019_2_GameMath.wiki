@@ -84,6 +84,12 @@
 
 #### 실습
 
+##### 실습 9: 동차좌표계에서의 변환
+
+[Lab09-01 동차좌표 가시화]()
+
+[Lab09-02 동차좌표 변환 행렬 가시화]()
+
 ##### 실습 8: 행렬과 변환
 
 [Lab08-01 3차원 행렬을 가시화하기](https://colab.research.google.com/drive/1lYt2No6fpMKNbtWkpeyjCfhIln4e9yOa)
