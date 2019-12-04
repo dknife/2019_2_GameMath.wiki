@@ -88,6 +88,8 @@
 
 [Lab10-01 복소수 가시화](https://colab.research.google.com/drive/1S6RH6CZ-UVrtmbJwWRJSHKknLG7sAtsf)
 
+[Lab10-02 복소수를 이용한 회전](https://colab.research.google.com/drive/1bUSZZtbEO7yMP8MbuMRUYCaYUvuvXqkC)
+
 ##### 실습 9: 동차좌표계에서의 변환
 
 [Lab09-01 동차좌표 가시화](https://colab.research.google.com/drive/1kTFO2E5jH-B1OaNNZ80vuCfhP3Cdwf5a)
